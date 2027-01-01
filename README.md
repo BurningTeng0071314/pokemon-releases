@@ -2,13 +2,13 @@
 
 **面向《宝可梦冠军》的 Windows 单打与双打对战记录工具。**
 
-[**下载 V0.1.2 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.2/Champions-v0.1.2-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.2)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
+[**下载 V0.1.3 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.3/Champions-v0.1.3-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.3)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
 
 我用采集卡把 Nintendo Switch 2 画面接到电脑上。打到第六回合时，谁先出手、上次吃了多少伤害、光墙还能挡几回合，光靠记忆很容易混。于是我做了冠军助手，把这些信息放在游戏画面旁边，打完也能逐回合回看。
 
 ## 下载与启动
 
-下载 [**Champions-v0.1.2-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.2/Champions-v0.1.2-win64.zip)，完整解压，双击 **冠军助手 V0.1.2.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
+下载 [**Champions-v0.1.3-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.3/Champions-v0.1.3-win64.zip)，完整解压，双击 **冠军助手 V0.1.3.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
 
 本仓库用于发布程序、说明和接收反馈，助手工程源码保留在私有仓库。GitHub 的「Code → Download ZIP」和发行页自动生成的两个 Source code 压缩包只含本仓库的说明和配图。请下载上面的 Windows 程序包。下载和使用免费，赞助完全自愿。
 
@@ -26,7 +26,17 @@
 
 点「选择窗口或屏幕」后，在系统弹窗里确认要共享的画面。优先只共享游戏窗口，避免展示私人通知。请保持来源窗口播放且不要最小化。如果有黑边、标题栏或工具面板，点预览下方的「裁切」，检测黑边或手动调整，保留姓名、血条和战斗消息。确认预览后点「下一步」选择单打或双打。
 
-视频展示了旧版的内嵌画面。**V0.1.2 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
+视频展示了旧版的内嵌画面。**V0.1.3 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
+
+## 怎么录下想保留的一局
+
+- **每局都录**　在赛前设置里打开「每局自动录制」，进入单打或双打。助手连续读到选人页或实战画面后开始录，看到胜负页后保存。也可以手动结算，或点红色计时停止并保存。
+- **只录这一局**　点击画面下方的「录制」，选择「只录这一局」。全屏时，点击画面上方的红色计时管理录制。
+- **回看和导出**　在「对战记录 → 录像库」播放、收藏或导出。有关联战报时可从战报进入，按识别到的回合跳转。文字复盘可以单独使用，之前没有录下的画面无法补录。
+
+自动录制和声音默认关闭。默认画质最高为 720p / 30 帧，支持来源分辨率。录制的是已接入的采集卡或窗口画面，声音取自已授权的来源音轨。仅在本机保存，优先使用 MP4，设备不支持时尝试 WebM。录制上限为单段 60 分钟，录像库最多约 8 GB，空间不足会暂停。重要对局请及时导出。
+
+整屏共享不自动录制，本地视频不会重复录制。选择窗口时请检查画面和音频里是否有隐私信息。自动起止依赖界面识别，比赛前请确认红色计时已经出现。
 
 ## 一场对战里能看到什么
 
@@ -36,6 +46,8 @@
 | 选择首发 | 查看双方阵容和可能的首发对位，试算选出与后排组合。 |
 | 对战进行中 | 查看双方招式的预计伤害范围、本局速度线、血量、异常状态、天气、场地与墙的剩余回合。 |
 | 复盘 | 按回合查看出招、换人、掉血、回复和能力等级变化，找出对局的转折点。 |
+
+V0.1.3 改进了洗翠黏美龙首次「闭关」的识别。读到招式会先标「闭关待核」，确认成功后同步防御等级和伤害估算。场地换人时只对变动的位置做短暂过渡，血量与状态会立即更新。
 
 ### 实战示例
 
