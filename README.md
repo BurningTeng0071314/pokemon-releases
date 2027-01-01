@@ -2,13 +2,13 @@
 
 **面向《宝可梦冠军》的 Windows 单打与双打对战记录工具。**
 
-[**下载 V0.1.1 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.1/Champions-v0.1.1-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.1)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
+[**下载 V0.1.2 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.2/Champions-v0.1.2-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.2)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
 
 我用采集卡把 Nintendo Switch 2 画面接到电脑上。打到第六回合时，谁先出手、上次吃了多少伤害、光墙还能挡几回合，光靠记忆很容易混。于是我做了冠军助手，把这些信息放在游戏画面旁边，打完也能逐回合回看。
 
 ## 下载与启动
 
-下载 [**Champions-v0.1.1-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.1/Champions-v0.1.1-win64.zip)，完整解压，双击 **冠军助手 V0.1.1.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
+下载 [**Champions-v0.1.2-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.2/Champions-v0.1.2-win64.zip)，完整解压，双击 **冠军助手 V0.1.2.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
 
 本仓库用于发布程序、说明和接收反馈，助手工程源码保留在私有仓库。GitHub 的「Code → Download ZIP」和发行页自动生成的两个 Source code 压缩包只含本仓库的说明和配图。请下载上面的 Windows 程序包。下载和使用免费，赞助完全自愿。
 
@@ -26,7 +26,7 @@
 
 点「选择窗口或屏幕」后，在系统弹窗里确认要共享的画面。优先只共享游戏窗口，避免展示私人通知。请保持来源窗口播放且不要最小化。如果有黑边、标题栏或工具面板，点预览下方的「裁切」，检测黑边或手动调整，保留姓名、血条和战斗消息。确认预览后点「下一步」选择单打或双打。
 
-视频展示了旧版的内嵌画面。**V0.1.1 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
+视频展示了旧版的内嵌画面。**V0.1.2 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
 
 ## 一场对战里能看到什么
 
@@ -56,6 +56,8 @@
 - **非官方工具**　画面识别和伤害估算可能有误，参加赛事请遵守主办方规则。
 
 ## 反馈与致谢
+
+软件内也可找到[赞助页](./SPONSOR.md)。在赛前设置页点击右上角「？」，或在对战页打开「设置与帮助」，点顶部「自愿赞助」即可在系统浏览器中查看。只有主动点击才会打开链接。
 
 欢迎[指出 Bug、提出修改意见](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)。如果方便，请附上单打或双打、视频时间点、当时的操作和助手显示的结果。公开截图前请遮住个人信息。
 
