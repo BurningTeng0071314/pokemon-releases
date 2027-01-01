@@ -2,23 +2,27 @@
 
 **面向《宝可梦冠军》的 Windows 单打与双打对战记录工具。**
 
-[**下载 V0.1.6 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.6/Champions-v0.1.6-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.6)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
+[**下载 V0.1.7 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.7/Champions-v0.1.7-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.7)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
 
 我用采集卡把 Nintendo Switch 2 画面接到电脑上。打到第六回合时，谁先出手、上次吃了多少伤害、光墙还能挡几回合，光靠记忆很容易混。于是我做了冠军助手，把这些信息放在游戏画面旁边，打完也能逐回合回看。
 
 ## 下载与启动
 
-下载 [**Champions-v0.1.6-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.6/Champions-v0.1.6-win64.zip)，完整解压，双击 **冠军助手 V0.1.6.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
+下载 [**Champions-v0.1.7-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.7/Champions-v0.1.7-win64.zip)，完整解压，双击 **冠军助手 V0.1.7.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
 
 本仓库用于发布程序、说明和接收反馈，助手工程源码保留在私有仓库。GitHub 的「Code → Download ZIP」和发行页自动生成的两个 Source code 压缩包只含本仓库的说明和配图。请下载上面的 Windows 程序包。下载和使用免费，赞助完全自愿。
 
-## V0.1.6 更新
+## V0.1.7 更新
 
-**旧版用户先手动升级一次。** 关闭原来的公开版，解压上面的 Windows 包，双击「冠军助手 V0.1.6.exe」。[夸克备用下载](https://pan.quark.cn/s/20ca7209688e) 沿用原分享文件夹，文件夹名仍含 V0.1.5，请选 **Champions-v0.1.6-win64.zip**。
+**已在用 V0.1.6**　打开程序，看到提示后点「一键更新」。没有提示时可从「？ → 设置与帮助」手动检查。升级后仍可用原快捷方式，实际版本号见设置页。同一 Windows 账户下沿用公开版的队伍、战报、录像和个人设置。
 
-- **启动检查，一键更新**　发现新的正式版时，点「一键更新」或「稍后」。助手会先核对更新清单的签名和文件，再在空闲时重启。对战、采集或录制时会等到下次启动。也可以在「？ → 设置与帮助」里手动检查。
-- **保留本机资料**　同一台电脑、同一 Windows 账户下，继续使用公开版原有的队伍、战报、录像和个人设置。以后用指向 V0.1.6 的原快捷方式就能打开已更新的版本。实际版本号见设置页。换机、换账户或从早期内嵌版迁移需另行转移资料。
-- **反推置顶**　在单打和双打的「回合记录」或「本局回顾」中，顶部可直接切换对手，查看能力点和可能携带的道具。下面的回合列表独立滚动。点箭头可以收起反推区。推算结果取决于已记录的伤害和场地信息。
+**首次使用或仍在 V0.1.5 及更早的公开版**　请下载 **Champions-v0.1.7-win64.zip**，完整解压后运行「冠军助手 V0.1.7.exe」。[夸克备用下载](https://pan.quark.cn/s/20ca7209688e) 沿用原分享，目录名仍带 V0.1.5。请按 ZIP 文件名选择新版。
+
+- **本机文字识别**　随包内置 PP-OCRv5，读取名牌、血量、招式提示和扫队截图。无需安装 Windows OCR 语言包，无需上传录像。实战跟局主要验证了简体中文。
+- **开局看全队速度**　点「本局速度线」或按 **S** 切换双方预览。极限零速、零速、满速、极速四档分开列出。三首恶龙为 106 / 118 / 150 / 165。对手有配点的匹配报队标为「队表推测」，只有相同阵容时标为「同队参考」。
+- **Mega 试算**　在「伤害对照」点进化候选，对比进化前后的速度、伤害、特性和天气。试算不会写入战报。确认进化后，后续记录按新形态计算。
+- **道具反推**　用急速折返等招式换人后，仍能把本回合的出手顺序归给原来的宝可梦。一次物理伤害不会直接排除特攻配法。速度支持讲究围巾时会说明原因，并保留推测标记。
+- **录像 1× / 2× / 3×**　在「本地视频」导入原片后，点画面下方的倍速按钮。三个档位均按原片每 0.2 秒取样，识别繁忙时自动等待。建议用 1080p H.264 MP4，兼容解码时实际速度会因电脑和文件格式而异。
 
 启动检查需要连接 GitHub。网络不通时可以继续使用本机功能，稍后再检查。更新过程不会上传你的队伍、对战记录或录像。
 
@@ -36,7 +40,7 @@
 
 点「选择窗口或屏幕」后，在系统弹窗里确认要共享的画面。优先只共享游戏窗口，避免展示私人通知。请保持来源窗口播放且不要最小化。如果有黑边、标题栏或工具面板，点预览下方的「裁切」，检测黑边或手动调整，保留姓名、血条和战斗消息。确认预览后点「下一步」选择单打或双打。
 
-视频展示了旧版的内嵌画面。**V0.1.6 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
+视频展示了旧版的内嵌画面。**V0.1.7 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和 1× 本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
 
 ## 怎么录下想保留的一局
 
@@ -76,7 +80,7 @@
 
 ## 画面与资料
 
-- **采集和补帧**　补帧只改变电脑预览，可能增加延迟。F 全屏，H 收起或显示分析，R 校正阵容，M 静音。单打和双打可从顶栏切换。
+- **采集和补帧**　补帧只改变电脑预览，可能增加延迟。S 双方速度预览，F 全屏，H 收起或显示分析，R 校正阵容，M 静音。单打和双打可从顶栏切换。
 - **队库与图鉴**　按宝可梦查找公开队伍、比赛与配置，查看冠军图鉴或全国图鉴。对战资料来自公开数据和历史样本，未接入 Pokémon HOME 官方实时数据库。
 - **使用范围**　尽量从选人页开始。中途接入从看见的回合起算。未确认配招、道具、特性或能力点时，伤害表会采用参考配置。采集和识别在本机进行。3D 立绘和 2D 像素图内置，GIF 与公开资料更新需联网。
 - **非官方工具**　画面识别和伤害估算可能有误，参加赛事请遵守主办方规则。
@@ -88,6 +92,8 @@
 欢迎[指出 Bug、提出修改意见](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)。如果方便，请附上单打或双打、视频时间点、当时的操作和助手显示的结果。公开截图前请遮住个人信息。
 
 特别感谢 **[Likely7](https://github.com/Likely7)** 和 [Veyra-NRVideo](https://github.com/Likely7/Veyra-NRVideo) 的所有贡献者，感谢你们开源并维护视频预览和补帧工具。
+
+本机文字识别采用 [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) 的 PP-OCRv5 模型、[RapidOCR](https://github.com/RapidAI/RapidOCR) 提供的 ONNX 文件与 [ONNX Runtime](https://github.com/microsoft/onnxruntime)。录像取帧使用 [MP4Box.js](https://github.com/gpac/mp4box.js)。感谢项目贡献者。
 
 单打阵容参考 [PokeDB Tokyo](https://champs.pokedb.tokyo/guide/opendata)。单打统计使用 [PokéKit](https://poke.itlibra.com/en/opendata) 整理的 Smogon 与 Pokémon Showdown 样本。双打配置及使用率参考 [MetaRoll](https://metaroll.app/)，模拟引擎使用 [Pokémon Showdown](https://github.com/smogon/pokemon-showdown)。各项目、商标和素材的权利归相应权利人所有。
 
