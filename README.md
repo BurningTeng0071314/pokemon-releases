@@ -2,13 +2,31 @@
 
 **面向《宝可梦冠军》的 Windows 单打与双打对战记录工具。**
 
-[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
+[**下载 V0.1.1 · Windows x64**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.1/Champions-v0.1.1-win64.zip)　·　[版本说明与校验值](https://github.com/BurningTeng0071314/pokemon-releases/releases/tag/v0.1.1)　·　[项目反馈](https://github.com/BurningTeng0071314/pokemon-releases/issues/new)　·　[自愿赞助](./SPONSOR.md)　·　[致谢 Veyra](https://github.com/Likely7/Veyra-NRVideo)
 
 我用采集卡把 Nintendo Switch 2 画面接到电脑上。打到第六回合时，谁先出手、上次吃了多少伤害、光墙还能挡几回合，光靠记忆很容易混。于是我做了冠军助手，把这些信息放在游戏画面旁边，打完也能逐回合回看。
 
-> **当前进度　·　发布版 V0.1**
->
-> 视频中的 V0.1 使用内嵌 Veyra。新版正在适配可选的独立窗口，也能接入其他画面来源。当前仅展示项目，暂未开放软件下载。助手源码保留在私有仓库，赞助完全自愿。
+## 下载与启动
+
+下载 [**Champions-v0.1.1-win64.zip**](https://github.com/BurningTeng0071314/pokemon-releases/releases/download/v0.1.1/Champions-v0.1.1-win64.zip)，完整解压，双击 **冠军助手 V0.1.1.exe**。适用于 Windows 10 / 11 x64。启动时如提示缺少 WebView2，请安装 [Microsoft Edge WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/) 的 Evergreen 版。
+
+本仓库用于发布程序、说明和接收反馈，助手工程源码保留在私有仓库。GitHub 的「Code → Download ZIP」和发行页自动生成的两个 Source code 压缩包只含本仓库的说明和配图。请下载上面的 Windows 程序包。下载和使用免费，赞助完全自愿。
+
+## 接入游戏画面
+
+**游戏区推荐横屏 16∶9、1920 × 1080、30 或 60 FPS。** 建议至少 1280 × 720，支持更高分辨率。这里指的是游戏本身占用的像素。小窗口外面再套一个 1080p 桌面，识别清晰度仍由小窗口决定。
+
+| 画面来源 | 连接方法 |
+| --- | --- |
+| USB 采集卡 | 点「采集卡 → 授权查找」，选设备、分辨率和帧率，再点「连接并预览」。 |
+| [Veyra](https://github.com/Likely7/Veyra-NRVideo) | 在独立的 Veyra 里连接采集卡、设置补帧，再到「窗口 / 投屏 → Veyra」选择它的播放窗口。 |
+| [OBS](https://obsproject.com/) | 在 OBS 里右键预览或来源，打开窗口投影，再选择投影窗口。使用 [OBS 虚拟摄像机](https://obsproject.com/kb/virtual-camera-guide) 时，在「采集卡」里选择 OBS Virtual Camera。 |
+| 手机投屏 | 先用自己的投屏工具把手机横屏镜像到电脑，再到「窗口 / 投屏 → 手机投屏」选择镜像窗口。 |
+| 其他窗口或录像 | 用「其他窗口」共享播放器或屏幕，或从「本地视频」打开对战录像。 |
+
+点「选择窗口或屏幕」后，在系统弹窗里确认要共享的画面。优先只共享游戏窗口，避免展示私人通知。请保持来源窗口播放且不要最小化。如果有黑边、标题栏或工具面板，点预览下方的「裁切」，检测黑边或手动调整，保留姓名、血条和战斗消息。确认预览后点「下一步」选择单打或双打。
+
+视频展示了旧版的内嵌画面。**V0.1.1 使用独立窗口接入**，不捆绑 Veyra、OBS 或手机投屏软件。窗口沿用来源软件的输出。采集卡直连和本地录像可选兼容光流补帧。请避免让两个程序同时占用一台采集卡。
 
 ## 一场对战里能看到什么
 
@@ -32,9 +50,10 @@
 
 ## 画面与资料
 
-- **采集和补帧**　连接采集卡，或打开本地录像。选好单打或双打后，也可以从顶栏切换。视频中使用 Veyra 处理电脑端预览，不改变主机游戏本身的帧率。
+- **采集和补帧**　补帧只改变电脑预览，可能增加延迟。F 全屏，H 收起或显示分析，R 校正阵容，M 静音。单打和双打可从顶栏切换。
 - **队库与图鉴**　按宝可梦查找公开队伍、比赛与配置，查看冠军图鉴或全国图鉴。对战资料来自公开数据和历史样本，未接入 Pokémon HOME 官方实时数据库。
-- **使用范围**　个人开发的非官方工具。画面识别和伤害估算可能有误，参加赛事请遵守主办方规则。
+- **使用范围**　尽量从选人页开始。中途接入从看见的回合起算。未确认配招、道具、特性或能力点时，伤害表会采用参考配置。采集和识别在本机进行。3D 立绘和 2D 像素图内置，GIF 与公开资料更新需联网。
+- **非官方工具**　画面识别和伤害估算可能有误，参加赛事请遵守主办方规则。
 
 ## 反馈与致谢
 
